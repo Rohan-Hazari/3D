@@ -8,7 +8,7 @@ export class TrailCanvas {
         this.ctx.fillStyle = 'black';
         this.ctx.fillRect(0, 0, width, height);
 
-        this.circleRadius = width * 0.05;
+        this.circleRadius = width * 0.07;
         this.fadeAlpha = 0.02;
 
         this.time = 0;
@@ -47,7 +47,7 @@ export class TrailCanvas {
                 // Add two waves together for a chaotic, organic offset
                 // Play with the numbers (3, 10, 5) to change how spiky or fast it is
                 const radiusOffset =
-                    Math.sin(angle * 15 + this.time * 0.5) * 1 +
+                    Math.sin(angle * 5 + this.time * 0.5) * 1 +
                     Math.cos(angle * 3 - this.time * 3) * 2;
 
                 const r = this.circleRadius + radiusOffset;

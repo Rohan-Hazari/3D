@@ -37,7 +37,7 @@ import {
   WebGPURenderer,
 } from "three/webgpu";
 import model from "../reliefs_high_compressed.glb?url";
-import marbleUrl from "./assets/plaster.jpg?url";
+import marbleUrl from "./assets/marble5.jpg?url";
 import * as THREE from "three";
 import { DRACOLoader } from "three/examples/jsm/loaders/DRACOLoader.js";
 import { GLTFLoader } from "three/examples/jsm/Addons.js";
